@@ -1,11 +1,11 @@
 {
-  "version": "0.4.69",
-  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.69",
-  "notes": "سجل التغييرات للإعدادات، وقائمة المواد، وقاعدة عدد الأكياس في أوامر العمل",
-  "published": "2026-11-28",
+  "version": "0.4.70",
+  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.70",
+  "notes": "Customer contact title on the form and the PDFs; parts catalogue attributes can shorten thousands to K and M; web look-and-feel pass",
+  "published": "2026-11-29",
   "windows": {
-    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.69/app-setup-0.4.69.exe",
-    "sha256": "39ff2b7e1f43bdb83758e10df13f3a730d2ec0ee03cf0813e49e3749e0ff34a3",
-    "size": 189357140
+    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.70/app-setup-0.4.70.exe",
+    "sha256": "66e763f20faebbb2b7668396b8052c26bc3961c4797b327a375fcb0c40b225f8",
+    "size": 189410237
   }
 }
