@@ -1,11 +1,11 @@
 {
-  "version": "0.4.70",
-  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.70",
-  "notes": "Customer contact title on the form and the PDFs; parts catalogue attributes can shorten thousands to K and M; web look-and-feel pass",
-  "published": "2026-11-29",
+  "version": "0.4.71",
+  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.71",
+  "notes": "HI-TOP Hub v0.4.71: Compatibility page (moulds, machines and products that fit), with warnings and an override when a planned mould does not fit; a product's weight must match its group and material; phone fields with a country code; comma thousands in number boxes; a PDF open in another program is still saved and uploaded; offer lines in the order written; search matches within one line and marks what it found; your own records open for editing when your role allows only your own; new workspace side rail; mixes link to their batch automatically",
+  "published": "2026-11-30",
   "windows": {
-    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.70/app-setup-0.4.70.exe",
-    "sha256": "66e763f20faebbb2b7668396b8052c26bc3961c4797b327a375fcb0c40b225f8",
-    "size": 189410237
+    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.71/app-setup-0.4.71.exe",
+    "sha256": "5fcd638bb030e9a570710fac42820066efcf78bf8cc9689b8805e13fe9511a06",
+    "size": 189688418
   }
 }
