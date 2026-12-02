@@ -1,11 +1,11 @@
 {
-  "version": "0.4.71",
-  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.71",
-  "notes": "HI-TOP Hub v0.4.71: Compatibility page (moulds, machines and products that fit), with warnings and an override when a planned mould does not fit; a product's weight must match its group and material; phone fields with a country code; comma thousands in number boxes; a PDF open in another program is still saved and uploaded; offer lines in the order written; search matches within one line and marks what it found; your own records open for editing when your role allows only your own; new workspace side rail; mixes link to their batch automatically",
-  "published": "2026-11-30",
+  "version": "0.4.72",
+  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.72",
+  "notes": "HI-TOP Hub v0.4.72: price offers: add a lead from the offer form, accept an expired offer, and expiry no longer drops temporary products; a line whose issued name shows a lost product is refused; invoice step 1 picks an exit document, then its lines, grouped by customer; the attributes dialog's list scrolls on the desktop; last year's orders, work orders and batches are in the live tables (the old archive tables are gone)",
+  "published": "2026-12-02",
   "windows": {
-    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.71/app-setup-0.4.71.exe",
-    "sha256": "5fcd638bb030e9a570710fac42820066efcf78bf8cc9689b8805e13fe9511a06",
-    "size": 189688418
+    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.72/app-setup-0.4.72.exe",
+    "sha256": "06b85a2ec5313143d4d39a5144c819231886aec5cd53a333501f795edb7351e7",
+    "size": 189692937
   }
 }
