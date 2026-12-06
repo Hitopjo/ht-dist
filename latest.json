@@ -1,11 +1,11 @@
 {
-  "version": "0.4.72",
-  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.72",
-  "notes": "HI-TOP Hub v0.4.72: price offers: add a lead from the offer form, accept an expired offer, and expiry no longer drops temporary products; a line whose issued name shows a lost product is refused; invoice step 1 picks an exit document, then its lines, grouped by customer; the attributes dialog's list scrolls on the desktop; last year's orders, work orders and batches are in the live tables (the old archive tables are gone)",
-  "published": "2026-12-02",
+  "version": "0.4.73",
+  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.73",
+  "notes": "HI-TOP Hub v0.4.73: record drawers built from layouts (invoices, batches, purchase orders, warehouse intakes, maintenance, HR and more) with the same look as the web; a running batch shows how long it has been waiting; signing in as another user without restarting no longer refuses maintenance saves; Saudi Arabia lists 78 towns",
+  "published": "2026-12-06",
   "windows": {
-    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.72/app-setup-0.4.72.exe",
-    "sha256": "06b85a2ec5313143d4d39a5144c819231886aec5cd53a333501f795edb7351e7",
-    "size": 189692937
+    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.73/app-setup-0.4.73.exe",
+    "sha256": "c6a128c22c2a261a7e8fc47a1536c92ff3ab0d11bff8155bc75556ce552c0602",
+    "size": 189976219
   }
 }
