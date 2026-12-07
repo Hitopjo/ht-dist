@@ -1,11 +1,11 @@
 {
-  "version": "0.4.73",
-  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.73",
-  "notes": "HI-TOP Hub v0.4.73: record drawers built from layouts (invoices, batches, purchase orders, warehouse intakes, maintenance, HR and more) with the same look as the web; a running batch shows how long it has been waiting; signing in as another user without restarting no longer refuses maintenance saves; Saudi Arabia lists 78 towns",
-  "published": "2026-12-06",
+  "version": "0.4.74",
+  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.74",
+  "notes": "HI-TOP Hub v0.4.74: the minimum-stock page and buy orders; supply, minimum and order quantity in the product form; a select's chosen value has a clear x; the machines timeline shows a block's details at the mouse; record drawers' header and close icon match the phone; app warnings and errors reach the hub so problems can be fixed sooner",
+  "published": "2026-12-07",
   "windows": {
-    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.73/app-setup-0.4.73.exe",
-    "sha256": "c6a128c22c2a261a7e8fc47a1536c92ff3ab0d11bff8155bc75556ce552c0602",
-    "size": 189976219
+    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.74/app-setup-0.4.74.exe",
+    "sha256": "fcc90d9d87423063d3689c378009f5122e3e2c061cfca2276e438388b1cebcb6",
+    "size": 190069016
   }
 }
