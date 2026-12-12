@@ -1,11 +1,11 @@
 {
-  "version": "0.4.74",
-  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.74",
-  "notes": "HI-TOP Hub v0.4.74: the minimum-stock page and buy orders; supply, minimum and order quantity in the product form; a select's chosen value has a clear x; the machines timeline shows a block's details at the mouse; record drawers' header and close icon match the phone; app warnings and errors reach the hub so problems can be fixed sooner",
-  "published": "2026-12-07",
+  "version": "0.4.75",
+  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.75",
+  "notes": "HI-TOP Hub v0.4.75: undo for a few seconds after deleting a record, and quitting the app no longer loses a delete still waiting; smoother motion on presses, tabs and dialogs; spare-parts review with Approve, Duplicate and Reject buttons (a rejected part keeps its reason and can be restored); a new shelf walk with per-shelf photos and counting; places filtered by domain; glue is now called adhesive everywhere",
+  "published": "2026-12-12",
   "windows": {
-    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.74/app-setup-0.4.74.exe",
-    "sha256": "fcc90d9d87423063d3689c378009f5122e3e2c061cfca2276e438388b1cebcb6",
-    "size": 190069016
+    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.75/app-setup-0.4.75.exe",
+    "sha256": "27f99ed85d451e00abad1dea502043911bc160c7d4d9c5cdda3106e47aa93f03",
+    "size": 190163988
   }
 }
