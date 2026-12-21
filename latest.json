@@ -1,11 +1,11 @@
 {
-  "version": "0.4.75",
-  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.75",
-  "notes": "HI-TOP Hub v0.4.75: undo for a few seconds after deleting a record, and quitting the app no longer loses a delete still waiting; smoother motion on presses, tabs and dialogs; spare-parts review with Approve, Duplicate and Reject buttons (a rejected part keeps its reason and can be restored); a new shelf walk with per-shelf photos and counting; places filtered by domain; glue is now called adhesive everywhere",
-  "published": "2026-12-12",
+  "version": "0.4.76",
+  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.76",
+  "notes": "HI-TOP Hub v0.4.76: the Mozon code (رمز مزن) on products and Warehouse Input, asked for when an intake is completed (or skipped), and editable from a Warehouse Input row's right-click menu; incoming POs can be pasted into the PO inbox, read and turned into a draft PO; countries and cities come from one shared list; the AI assistant and help pages for those who have them",
+  "published": "2026-12-21",
   "windows": {
-    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.75/app-setup-0.4.75.exe",
-    "sha256": "27f99ed85d451e00abad1dea502043911bc160c7d4d9c5cdda3106e47aa93f03",
-    "size": 190163988
+    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.76/app-setup-0.4.76.exe",
+    "sha256": "04e5c054baa2f7fc21e6b73d38c3ec9ea60b13b0935ffd2d41e1dc9881d3c403",
+    "size": 190625937
   }
 }
