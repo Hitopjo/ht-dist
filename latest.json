@@ -1,11 +1,11 @@
 {
-  "version": "0.4.76",
-  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.76",
-  "notes": "HI-TOP Hub v0.4.76: the Mozon code (رمز مزن) on products and Warehouse Input, asked for when an intake is completed (or skipped), and editable from a Warehouse Input row's right-click menu; incoming POs can be pasted into the PO inbox, read and turned into a draft PO; countries and cities come from one shared list; the AI assistant and help pages for those who have them",
-  "published": "2026-12-21",
+  "version": "0.4.77",
+  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.77",
+  "notes": "Creating a work order from a PO line is quick; repair kits in the spare parts store.",
+  "published": "2026-12-27",
   "windows": {
-    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.76/app-setup-0.4.76.exe",
-    "sha256": "04e5c054baa2f7fc21e6b73d38c3ec9ea60b13b0935ffd2d41e1dc9881d3c403",
-    "size": 190625937
+    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.77/app-setup-0.4.77.exe",
+    "sha256": "0de52eda82943f726a083f4d14caa2607de2efa8bfa1949f381aa388eb2a9fc2",
+    "size": 192840705
   }
 }
