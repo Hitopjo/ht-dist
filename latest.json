@@ -1,11 +1,11 @@
 {
-  "version": "0.4.77",
-  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.77",
-  "notes": "Creating a work order from a PO line is quick; repair kits in the spare parts store.",
-  "published": "2026-12-27",
+  "version": "0.4.78",
+  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.78",
+  "notes": "Invoices keep their saved lines and sets; forms keep their input after minimizing; contact titles on invoices and packing lists; table highlighting takes effect; special characters print in PDFs.",
+  "published": "2026-12-28",
   "windows": {
-    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.77/app-setup-0.4.77.exe",
-    "sha256": "0de52eda82943f726a083f4d14caa2607de2efa8bfa1949f381aa388eb2a9fc2",
-    "size": 192840705
+    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.78/app-setup-0.4.78.exe",
+    "sha256": "995e48053d6d198fedb361fe18eb6c51b376f4620bca289716bcf111156b38eb",
+    "size": 192849403
   }
 }
