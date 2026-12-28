@@ -1,11 +1,11 @@
 {
-  "version": "0.4.78",
-  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.78",
-  "notes": "Invoices keep their saved lines and sets; forms keep their input after minimizing; contact titles on invoices and packing lists; table highlighting takes effect; special characters print in PDFs.",
-  "published": "2026-12-28",
+  "version": "0.4.79",
+  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.79",
+  "notes": "Dropdown options: admins can hide, stop and re-offer the options of a dropdown field from the form gear or the new Dropdowns page, with a change log to revert.",
+  "published": "2026-12-29",
   "windows": {
-    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.78/app-setup-0.4.78.exe",
-    "sha256": "995e48053d6d198fedb361fe18eb6c51b376f4620bca289716bcf111156b38eb",
-    "size": 192849403
+    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.79/app-setup-0.4.79.exe",
+    "sha256": "362f8bb1bf7f8297c31498c56e305df6977535bc90bba7f2d3dc5f19ee14e842",
+    "size": 191104164
   }
 }
