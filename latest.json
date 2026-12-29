@@ -1,11 +1,11 @@
 {
-  "version": "0.4.79",
-  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.79",
-  "notes": "Dropdown options: admins can hide, stop and re-offer the options of a dropdown field from the form gear or the new Dropdowns page, with a change log to revert.",
-  "published": "2026-12-29",
+  "version": "0.4.80",
+  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.80",
+  "notes": "Invoices: one documents button opens the viewer with the invoice, packing list and SABER; SABER shows its expiry and a done certificate of origin its submit time. Invoices that now fit on one page print on one page, and the packing list prints the invoice note.",
+  "published": "2026-12-30",
   "windows": {
-    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.79/app-setup-0.4.79.exe",
-    "sha256": "362f8bb1bf7f8297c31498c56e305df6977535bc90bba7f2d3dc5f19ee14e842",
-    "size": 191104164
+    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.80/app-setup-0.4.80.exe",
+    "sha256": "d237a80917f9e1dc1d40509ad62f1820e4c651ea3e07cc5b3fa5b0def0efc55f",
+    "size": 193042096
   }
 }
