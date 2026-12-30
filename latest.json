@@ -1,11 +1,11 @@
 {
-  "version": "0.4.80",
-  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.80",
-  "notes": "Invoices: one documents button opens the viewer with the invoice, packing list and SABER; SABER shows its expiry and a done certificate of origin its submit time. Invoices that now fit on one page print on one page, and the packing list prints the invoice note.",
-  "published": "2026-12-30",
+  "version": "0.4.81",
+  "release_page": "https://github.com/Hitopjo/ht-dist/releases/tag/v0.4.81",
+  "notes": "Invoices: a new 'hide logo names' tick removes logo names from an invoice's PDFs. The employee form no longer offers a travelling employee's number as free.",
+  "published": "2026-12-31",
   "windows": {
-    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.80/app-setup-0.4.80.exe",
-    "sha256": "d237a80917f9e1dc1d40509ad62f1820e4c651ea3e07cc5b3fa5b0def0efc55f",
-    "size": 193042096
+    "url": "https://github.com/Hitopjo/ht-dist/releases/download/v0.4.81/app-setup-0.4.81.exe",
+    "sha256": "1a48e94ea1d4882c5701b2d0ddaa86cde43007e63dae0f655c5aa23038d6f21f",
+    "size": 191115274
   }
 }
